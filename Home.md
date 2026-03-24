@@ -1,7 +1,7 @@
 Welcome to the sc-publisher-sub-exp-tool wiki!
 # [PriceForge - Smallcase Subscription Pricing Experimentation Tool for Publishers](https://siddhant-sarkar-902.github.io/sc-publisher-sub-exp-tool/)
 ### Product Requirements Document
-**Platform:** smallcase Publisher Platform | **PM Layer:** PM2 Publisher Team
+**Platform:** smallcase Publisher Platform | **PM Layer:** Publisher Team
 **Version:** 1.0 | **Date:** March 2026
 
 ---
